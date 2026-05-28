@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>IQ Option — Trade CFDs on Stocks, Forex and Crypto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="sections.css">
+</head>
+<body>
+
+<!-- HERO -->
+<main class="hero">
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="IQ Option home">
+      <img src="assets/logo-mark.png" alt="" class="brand-mark">
+      <span>iq option</span>
+    </a>
+
+    <!-- HAMBURGER BUTTON (mobile only) -->
+    <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <div class="nav-item dropdown">
+        <button class="nav-button" type="button" aria-expanded="false">Download App <span class="chevron"></span></button>
+        <div class="dropdown-panel download-panel">
+          <a class="download-row" href="#"><img src="assets/windows.png" alt=""><span><strong>Download for Windows</strong><small>130 MB · Windows 7 or later</small></span></a>
+          <a class="download-row" href="#"><img src="assets/apple.png" alt=""><span><strong>Available on the App Store</strong><small>163.3 MB · iOS 15 or later</small></span></a>
+          <a class="download-row" href="#"><img src="assets/google-play.png" alt=""><span><strong>Get it on Google Play</strong><small>74 MB · Android 7.0 or later</small></span></a>
+          <a class="download-row" href="#"><img src="assets/android.png" alt=""><span><strong>Android APK</strong><small>74 MB · Android 5.1 or later</small></span></a>
+          <a class="all-apps" href="#">All available apps <span>›</span></a>
+        </div>
+      </div>
+      <div class="nav-item dropdown">
+        <button class="nav-button" type="button" aria-expanded="false">For Traders <span class="chevron"></span></button>
+        <div class="dropdown-panel traders-panel">
+          <section>
+            <h3>Markets &amp; Assets</h3>
+            <a href="#">Crypto</a><a href="#">ETFs</a><a href="#">Commodities</a>
+            <a href="#">Forex</a><a href="#">Indices</a><a href="#">Stocks</a>
+          </section>
+          <section>
+            <h3>Analytics</h3>
+            <a href="#">Historical Quotes</a><a href="#">Calendars</a><a href="#">Trading specifications</a>
+            <h3 class="spaced-title">Education</h3>
+            <a href="#">Video tutorials</a><a href="#">The basics of margin trading</a><a href="#">Demo trading</a>
+          </section>
+          <section>
+            <h3>Community</h3>
+            <a href="#">Tournaments</a><a href="#">Our blog</a><a href="#">Promotions</a>
+            <h3 class="spaced-title">Services</h3>
+            <a href="#">Help</a><a href="#">Deposits &amp; withdrawals</a>
+          </section>
+        </div>
+      </div>
+      <div class="nav-item dropdown">
+        <button class="nav-button" type="button" aria-expanded="false">About Us <span class="chevron"></span></button>
+        <div class="dropdown-panel about-panel">
+          <a href="#">In Numbers</a><a href="#">In the Press</a><a href="#">Contact Us</a>
+          <a href="#">Awards</a><a href="#">Licenses and Safeguards</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-actions" id="headerActions">
+      <div class="nav-item dropdown lang-dropdown">
+        <button class="nav-button language-button" type="button" aria-expanded="false">EN <span class="chevron"></span></button>
+        <div class="dropdown-panel lang-panel"><a href="#">EN<a href="#">ES<a href="#">FR</a><a href="#">ITA</a><a href="#">DSH</a><a href="#">SVK</a><a href="#">FLP</div>
+      </div>
+      <button class="login-button" type="button"><span class="login-icon" aria-hidden="true"></span>Log In</button>
+      <button class="signup-button" type="button">Sign Up</button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU OVERLAY -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <span class="mobile-section-label">Trading</span>
+    <a href="#">Download App</a>
+    <a href="#">Crypto</a>
+    <a href="#">Forex</a>
+    <a href="#">Stocks</a>
+    <a href="#">ETFs</a>
+    <div class="mobile-divider"></div>
+    <span class="mobile-section-label">Learn</span>
+    <a href="#">Video tutorials</a>
+    <a href="#">Demo trading</a>
+    <a href="#">Tournaments</a>
+    <div class="mobile-divider"></div>
+    <span class="mobile-section-label">Company</span>
+    <a href="#">About Us</a>
+    <a href="#">Awards</a>
+    <a href="#">Contact Us</a>
+    <div class="mobile-divider"></div>
+    <button class="login-button" type="button" style="width:100%;justify-content:center;margin-top:4px"><span class="login-icon" aria-hidden="true"></span>Log In</button>
+    <a href="#" class="mobile-cta">Create an account</a>
+  </div>
+
+  <section class="hero-content">
+    <a class="ticker" href="#">
+      <img src="assets/ticker-eurusd.png" alt="" class="ticker-icon">
+      <strong class="ticker-name">EUR/USD (OTC)</strong>
+      <em class="ticker-price">1.0864</em>
+      <span class="ticker-change">-0.48%</span>
+      <b class="ticker-arrow">v</b>
+      <i>›</i>
+    </a>
+    <h1>12 years of launching<br>trading careers</h1>
+    <p>Join IQ Option — the first-choice broker for 180 542 236 traders across 180 countries.</p>
+    <div class="hero-actions">
+      <a class="primary-cta" href="#">Create an account</a>
+      <a class="secondary-cta" href="#">Try free demo</a>
+    </div>
+    <a class="trustpilot" href="#">
+      <img src="assets/trustpilot-star.png" alt="" class="trust-star">
+      <strong>4.3 ★</strong>
+      <span>on Trustpilot</span>
+    </a>
+  </section>
+</main>
+
+<!-- HTML structure needed -->
+<div class="video-section">
+  <div class="video-wrapper">
+    <video class="fullscreen-video loop-video" src="assets/loop.webm" autoplay loop muted playsinline></video>
+    <video class="fullscreen-video main-video" src="assets/end.webm" muted playsinline></video>
+  </div>
+</div>
+
+<!-- AWARDS -->
+<section class="awards-section">
+  <div class="awards-list">
+    <article class="award-item">
+      <img src="assets/award-laurel-left.png" alt="" class="award-laurel">
+      <div class="award-content">
+        <img src="assets/award-trusted-icon.png" alt="" class="award-icon">
+        <h2>Most Trusted Broker Nigeria</h2>
+        <p>World Business Outlook</p><span>2025</span>
+      </div>
+      <img src="assets/award-laurel-right.png" alt="" class="award-laurel">
+    </article>
+    <article class="award-item">
+      <img src="assets/award-laurel-left.png" alt="" class="award-laurel">
+      <div class="award-content">
+        <img src="assets/award-innovative-icon.png" alt="" class="award-icon">
+        <h2>Most Innovative Trading Platform</h2>
+        <p>World Business Outlook</p><span>2022</span>
+      </div>
+      <img src="assets/award-laurel-right.png" alt="" class="award-laurel">
+    </article>
+    <article class="award-item">
+      <img src="assets/award-laurel-left.png" alt="" class="award-laurel">
+      <div class="award-content">
+        <img src="assets/award-platform-icon.png" alt="" class="award-icon">
+        <h2>Best Trading Platform</h2>
+        <p>World Forex Award</p><span>2024</span>
+      </div>
+      <img src="assets/award-laurel-right.png" alt="" class="award-laurel">
+    </article>
+    <article class="award-item">
+      <img src="assets/award-laurel-left.png" alt="" class="award-laurel">
+      <div class="award-content">
+        <img src="assets/award-mobile-icon.png" alt="" class="award-icon">
+        <h2>Best Mobile Trading App</h2>
+        <p>World Forex Award</p><span>2024</span>
+      </div>
+      <img src="assets/award-laurel-right.png" alt="" class="award-laurel">
+    </article>
+  </div>
+</section>
+
+<!-- PARTNER -->
+<section class="partner-section">
+  <img src="assets/third-section-card.png" alt="United Autosports and McLaren partnership" class="partner-card">
+</section>
+
+<!-- SPEED -->
+<section class="speed-section">
+  <div class="speed-copy">
+    <h2>Stay ahead with<br>high-speed trading &amp;<br>advanced tech</h2>
+    <a href="#" class="speed-cta">Start trading</a>
+  </div>
+  <div class="speed-video-card">
+    <video class="speed-video" preload="auto" playsinline>
+      <source src="assets/high-speed-trading-video.mp4" type="video/mp4">
+    </video>
+    <div class="speed-video-overlay" aria-hidden="true">
+      <img src="assets/vid-section-poster.webp" alt="" class="speed-video-poster">
+    </div>
+    <button class="speed-play" type="button" aria-label="Play video">
+      <span class="speed-play-icon" aria-hidden="true"></span>
+      <span><strong>12 years of history</strong><em>1:17</em></span>
+    </button>
+    <button class="speed-sound" type="button" aria-label="Unmute video">
+      <span class="speed-sound-slash" aria-hidden="true"></span>
+    </button>
+  </div>
+</section>
+
+<!-- MILESTONES -->
+<div id="milestones" class="milestones-header">
+  <h2 class="milestones-title">Milestones that built<br>our legacy</h2>
+  <div class="badge-block">
+    <img src="assets/badge.png" alt="" class="badge-img">
+    <p class="badge-text">Registered<br>with official<br>regulators</p>
+  </div>
+</div>
+<div class="timeline-wrapper">
+  <div class="timeline-track" id="timelineTrack">
+    <div class="timeline-fill" id="timelineFill"></div>
+    <div class="timeline-dot" id="timelineDot"></div>
+  </div>
+  <div class="timeline-labels">
+    <span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span>
+    <span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span>
+    <span>2023</span><span>2024</span><span>2025</span>
+  </div>
+</div>
+<div class="carousel-outer">
+  <button class="nav-btn nav-prev" id="prevBtn" aria-label="Previous">‹</button>
+  <div class="carousel-viewport" id="carouselViewport">
+    <div class="carousel-track" id="carouselTrack">
+      <div class="card" data-year="2013" data-index="0"><div class="card-top"><span class="card-year">2013</span></div><h3 class="card-title">The Beginning</h3><p class="card-body">IQ Option's platform launches, featuring Binary Options, some CFD assets, and 10 indicators.</p></div>
+      <div class="card" data-year="2014" data-index="1"><div class="card-top"><span class="card-year">2014</span><img src="assets/medal.png" alt="Award" class="card-logo medal-icon"></div><h3 class="card-title">The First Platform</h3><p class="card-body">IQ Option brand debuts with a web platform and Android app, winning Best Trading Platform at Forex Awards.</p></div>
+      <div class="card" data-year="2015" data-index="2"><div class="card-top"><span class="card-year">2015</span></div><h3 class="card-title">A Game Changer</h3><p class="card-body">A total platform redesign with a new architecture. Apps launched for all OS and 1M users onboard.</p></div>
+      <div class="card" data-year="2016" data-index="3"><div class="card-top"><span class="card-year">2016</span><img src="assets/aston-martin.png" alt="Aston Martin" class="card-logo"></div><h3 class="card-title">Racing Ahead</h3><p class="card-body">IQ Option 4.0 launches with blazing speed. Aston Martin partnership, and Best Technology Application win.</p></div>
+      <div class="card" data-year="2017" data-index="4"><div class="card-top"><span class="card-year">2017</span></div><h3 class="card-title">Racing Ahead</h3><p class="card-highlight">25M users on board</p></div>
+      <div class="card" data-year="2018" data-index="5"><div class="card-top"><span class="card-year">2018</span><img src="assets/red-bull.png" alt="Red Bull Racing" class="card-logo"></div><h3 class="card-title">Racing Ahead</h3><p class="card-body">Crypto CFDs added. IQ Option sponsors Red Bull Racing.</p></div>
+      <div class="card" data-year="2019" data-index="6"><div class="card-top"><span class="card-year">2019</span></div><h3 class="card-title">Teaching to Trade</h3><p class="card-body">Forex Options launched alongside new educational content and tutorials.</p></div>
+      <div class="card" data-year="2020" data-index="7"><div class="card-top"><span class="card-year">2020</span><span class="card-stat">140k Affiliates</span></div><h3 class="card-title">Margin Trading &amp; Affiliate Boom</h3><p class="card-body">Forex on margin introduced. 140K affiliates joined the IQ Option program.</p></div>
+      <div class="card" data-year="2021" data-index="8"><div class="card-top"><span class="card-year">2021</span><span class="card-stat">50M Users</span></div><h3 class="card-title">Breaking Records</h3><p class="card-body">50M users, $300M trade volume, and advanced charting tools go live.</p></div>
+      <div class="card" data-year="2022" data-index="9"><div class="card-top"><span class="card-year">2022</span><span class="card-stat">80M Users</span></div><h3 class="card-title">Big Growth</h3><p class="card-body">80M users reached, and Affstore, a multi-brand affiliate program, is introduced.</p></div>
+      <div class="card" data-year="2023" data-index="10"><div class="card-top"><span class="card-year">2023</span></div><h3 class="card-title">Rewards for Traders</h3><p class="card-body">Loyalty Program and script indicators unveiled.</p></div>
+      <div class="card" data-year="2024" data-index="11"><div class="card-top"><span class="card-year">2024</span><span class="card-stat">100M Users</span></div><h3 class="card-title">100M Strong</h3><p class="card-body">100 million users, 550 assets, and new incentives like risk-free trades and deposit bonuses.</p></div>
+      <div class="card" data-year="2025" data-index="12"><div class="card-top"><span class="card-year">2025</span><img src="assets/united-mclaren.png" alt="United Autosports McLaren" class="card-logo"></div><h3 class="card-title">IQ Option x United Autosports</h3><p class="card-body">Partnership with the UK's fastest-growing motorsport team, merging trading and racing.</p></div>
+    </div>
+  </div>
+  <button class="nav-btn nav-next" id="nextBtn" aria-label="Next">›</button>
+</div>
+
+<!-- TECH -->
+<section class="tech-section">
+  <div class="tech-container">
+    <div class="tech-header fade-in">
+      <div class="tech-header-left"><h2 class="tech-heading">Our best tech —<br>for your comfort</h2></div>
+      <div class="tech-header-right"><p class="tech-subtext">Make sense of those charts with live strategies, pro-level tools, and expert-backed insights.</p></div>
+    </div>
+    <div class="tech-feature">
+      <div class="tech-left fade-in">
+        <h3 class="tech-title">Themed Chats</h3>
+        <p class="tech-desc">Chat directly with traders about Forex, crypto, and more.</p>
+        <button class="tech-cta">Get started</button>
+      </div>
+      <div class="tech-panels fade-in">
+        <div class="chat-panel">
+          <ul class="chat-list">
+            <li class="chat-item"><div class="chat-icon icon-support"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="12" width="4" height="8" rx="1" fill="white"/><rect x="10" y="7" width="4" height="13" rx="1" fill="white"/><rect x="17" y="3" width="4" height="17" rx="1" fill="white"/></svg></div><div class="chat-info"><span class="chat-name is-orange">Support</span><span class="chat-sub">Every day, around the clock</span></div><span class="online-dot"></span></li>
+            <li class="chat-item"><div class="chat-icon icon-flag"><span>🇬🇧</span></div><div class="chat-info"><span class="chat-name">English Chat</span><span class="chat-sub">Similar trading style ...</span></div></li>
+            <li class="chat-item"><div class="chat-icon icon-crypto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><text x="4" y="18" font-size="16" font-weight="700" fill="white" font-family="Arial">₿</text></svg></div><div class="chat-info"><span class="chat-name">Crypto Chat</span><span class="chat-sub">Hi there!</span></div></li>
+            <li class="chat-item"><div class="chat-icon icon-forex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><text x="5" y="18" font-size="15" font-weight="700" fill="white" font-family="Arial">$</text></svg></div><div class="chat-info"><span class="chat-name">Forex Chat</span><span class="chat-sub">Even with sentiment ...</span></div></li>
+            <li class="chat-item"><div class="chat-icon icon-stocks"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 18v-2h2v-4h2v4h2v-7h2v7h2v-9h2v9h2v-5h2v5h1v2H3z" fill="white"/></svg></div><div class="chat-info"><span class="chat-name">Stocks Chat</span><span class="chat-sub">Just wait I am preparing ...</span></div></li>
+          </ul>
+        </div>
+        <div class="chart-panel"><canvas id="chartCanvas"></canvas></div>
+      </div>
+    </div>
+    <nav class="tab-nav">
+      <button class="tab-item" data-tab="live-strategies">Live Strategies</button>
+      <button class="tab-item" data-tab="script-indicators">Script Indicators</button>
+      <button class="tab-item" data-tab="on-platform-webinars">On-Platform Webinars</button>
+      <button class="tab-item active" data-tab="themed-chats">Themed Chats</button>
+    </nav>
+  </div>
+</section>
+
+<!-- VIRTUAL FUNDS -->
+<section class="vh-section">
+  <h2 class="vh-heading">Trade live charts with<br>virtual funds</h2>
+  <div class="vh-slot-card">
+    <div class="vh-digits">
+      <div class="vh-dollar">$</div>
+      <div class="vh-col"><div class="vh-strip" id="s0"></div></div>
+      <div class="vh-col"><div class="vh-strip" id="s1"></div></div>
+      <div class="vh-col"><div class="vh-strip" id="s2"></div></div>
+      <div class="vh-col"><div class="vh-strip" id="s3"></div></div>
+      <div class="vh-col"><div class="vh-strip" id="s4"></div></div>
+    </div>
+  </div>
+  <div class="vh-features">
+    <div class="vh-feature">
+      <svg class="vh-check" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.6"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      $10,000 preloaded in your demo account
+    </div>
+    <div class="vh-feature">
+      <svg class="vh-check" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.6"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Unlimited balance refills at any time
+    </div>
+  </div>
+  <a href="#" class="vh-cta">Try demo account</a>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="adv-section">
+  <div class="adv-header reveal">
+    <h2 class="adv-header__title">Advantages &amp;<br>special bonuses</h2>
+    <p class="adv-header__desc">Unlock special rewards to keep your trading going strong — from welcome boosters to trade insurance.</p>
+  </div>
+  <div class="adv-middle">
+    <div class="adv-card adv-card--benefits reveal">
+      <div class="adv-card__glow adv-card__glow--br"></div>
+      <div class="adv-card__content">
+        <div>
+          <h3 class="adv-card__title">Extra benefits<br>&amp; rewards</h3>
+          <p class="adv-card__desc">Enjoy exclusive perks that enhance<br>your strategy and profits</p>
+        </div>
+        <ul class="adv-checklist">
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Deposit bonuses</strong></li>
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Risk-free trades</strong></li>
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>No deposit bonuses</strong></li>
+        </ul>
+      </div>
+      <div class="adv-card__media adv-card__media--phone">
+        <video class="card-video" autoplay muted loop playsinline><source src="assets/phone-video.webm" type="video/mp4"></video>
+      </div>
+    </div>
+    <div class="adv-card adv-card--vip reveal">
+      <div class="adv-card__glow adv-card__glow--top"></div>
+      <div class="adv-card__content adv-card__content--vip">
+        <img src="assets/crown.avif" class="crown-img" alt="VIP Crown">
+        <h3 class="adv-card__title">Trade on VIP<br>terms</h3>
+        <p class="adv-card__desc">Elevate your trading with special VIP advantages</p>
+        <ul class="adv-checklist adv-checklist--vip">
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>1.5x Profitability</strong></li>
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Expert strategies</strong></li>
+        </ul>
+        <a href="#" class="adv-link">Become a VIP <span class="adv-link__icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#f07520" stroke-width="1.7"/><path d="M8.5 11h5M11 8.5l2.5 2.5-2.5 2.5" stroke="#f07520" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+  <div class="adv-card adv-card--tournaments reveal">
+    <div class="adv-card__glow adv-card__glow--right"></div>
+    <div class="adv-card__content adv-card__content--tournaments">
+      <div class="adv-tournaments__text">
+        <h3 class="adv-card__title adv-card__title--lg">Compete for the<br>grand cash prizes<br>in tournaments</h3>
+        <p class="adv-card__desc" style="margin-top:14px;max-width:280px">Put your skills to the test in our trading competitions. Trade, climb the leaderboard, and win!</p>
+        <ul class="adv-checklist adv-checklist--spaced">
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>No entry fees</strong></li>
+          <li class="adv-checklist__item"><span class="adv-check-icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#22c55e" stroke-width="1.7"/><path d="M6.8 11.3L9.7 14.2L15.2 8.2" stroke="#22c55e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Prize pool up to $250,000</strong></li>
+        </ul>
+        <a href="#" class="adv-link">Participate <span class="adv-link__icon"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#f07520" stroke-width="1.7"/><path d="M8.5 11h5M11 8.5l2.5 2.5-2.5 2.5" stroke="#f07520" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+      <div class="adv-card__media adv-card__media--dashboard">
+        <video class="dashboard-video" autoplay muted loop playsinline><source src="assets/dashboard-video.webm" type="video/mp4"></video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOSITS & WITHDRAWALS -->
+<section class="dw-section reveal">
+  <div class="dw-inner">
+    <h2 class="dw-heading">Fast &amp; secure deposits &amp;<br>withdrawals in <span class="dw-country"><img src="assets/nigeria-flag.jpg" alt="Nigeria" class="dw-flag">Nigeria</span></h2>
+    <div class="dw-carousel-wrap">
+      <button class="dw-arrow dw-arrow--prev" id="dwPrev" aria-label="Previous">‹</button>
+      <div class="dw-track-clip" id="dwClip">
+        <div class="dw-track" id="dwTrack">
+          <div class="dw-card"><span class="dw-badge dw-badge--instant">◆ Instant</span><div class="dw-logo-wrap"><img src="assets/mastercard.svg" alt="Mastercard" class="dw-logo"></div><span class="dw-name">Mastercard</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/bank-transfer.svg" alt="Bank transfer" class="dw-logo"></div><span class="dw-name">Bank transfer</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/opay.svg" alt="OPay" class="dw-logo"></div><span class="dw-name">OPay</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/palmpay.svg" alt="PalmPay" class="dw-logo"></div><span class="dw-name">PalmPay</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/neteller.svg" alt="Neteller" class="dw-logo"></div><span class="dw-name">Neteller</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/volet.svg" alt="Volet" class="dw-logo"></div><span class="dw-name">Volet</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/visa.svg" alt="Visa" class="dw-logo"></div><span class="dw-name">Visa</span></div>
+          <div class="dw-card"><span class="dw-badge"><svg class="dw-clock" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3.5l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>15 minutes</span><div class="dw-logo-wrap"><img src="assets/skrill.svg" alt="Skrill" class="dw-logo"></div><span class="dw-name">Skrill</span></div>
+        </div>
+      </div>
+      <button class="dw-arrow dw-arrow--next" id="dwNext" aria-label="Next">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="tm-section">
+  <div class="tm-inner">
+    <h2 class="tm-heading reveal">We've received warm greetings from our traders.<span class="tm-heading-muted">Hear what they have to say about us</span></h2>
+    <div class="tm-stats reveal">
+      <div class="tm-stat"><span class="tm-stat-num" data-target="313639" data-fmt="spaced">313 639</span><span class="tm-stat-label">AppStore &amp; Google Play reviews</span></div>
+      <div class="tm-stat"><span class="tm-stat-num tm-stat-num--row"><span class="tm-countup" data-target="4.4" data-fmt="decimal">4.4</span><span class="tm-stars">★★★★★</span></span><span class="tm-stat-label">A highly rated &amp; trusted app</span></div>
+      <div class="tm-stat"><span class="tm-stat-num" data-target="148" data-fmt="M">148M</span><span class="tm-stat-label">Registered accounts</span></div>
+      <div class="tm-stat tm-stat--award"><img src="assets/last-award.avif" alt="Award" class="tm-award-icon-img"><span class="tm-stat-label">Last award in 2025</span></div>
+    </div>
+    <div class="tm-grid reveal">
+      <div class="tm-cell tm-cell--video-big">
+        <video class="tm-video" preload="metadata" playsinline><source src="assets/review1.mp4" type="video/mp4"></video>
+        <div class="tm-vgrad"></div>
+        <button class="tm-play" aria-label="Play">▶</button>
+        <div class="tm-vmeta"><span class="tm-vname">Genisson</span><span class="tm-vdur">0:36</span></div>
+        <button class="tm-mute" aria-label="Mute">🔊</button>
+      </div>
+      <div class="tm-cell tm-cell--text">
+        <div class="tm-rstars">★ 5 · Stars</div>
+        <h3 class="tm-rtitle">It was easier<br>than I initially<br>expected</h3>
+        <p class="tm-rbody">IQ offers the best trading platform by far. It is easy to use and navigate, even for beginners, and the platform has plenty of tools that make trading easy and painless.</p>
+        <div class="tm-rauthor"><div class="tm-ravatar"><img src="assets/review2.webp" alt="Javier Torres"></div><div><span class="tm-rname">Javier Torres</span><span class="tm-rloc">Mexico City, Mexico</span></div></div>
+      </div>
+      <div class="tm-cell tm-cell--dark">
+        <div class="tm-rstars tm-rstars--green">★ 5 · Stars</div>
+        <h3 class="tm-rtitle">Absolutely love<br>this traderoom!</h3>
+        <p class="tm-rbody">It's hands down the most intuitive and visually appealing trading setup I've ever used. Tons of customization options, pro-level features, and a clean, uncluttered interface. Keep up the great work!</p>
+        <div class="tm-rauthor"><div class="tm-ravatar"><img src="assets/review3.webp" alt="Saud Al-Marri"></div><div><span class="tm-rname">Saud Al-Marri</span><span class="tm-rloc">Doha, Qatar</span></div></div>
+      </div>
+      <div class="tm-cell tm-cell--video-sm">
+        <video class="tm-video" preload="metadata" playsinline><source src="assets/review4.mp4" type="video/mp4"></video>
+        <div class="tm-vgrad"></div>
+        <button class="tm-play" aria-label="Play">▶</button>
+        <div class="tm-social">
+          <div class="tm-social-user"><div class="tm-social-av"></div><span>MurphyTrader ✪</span></div>
+          <p>Super smooth and easy to use! Fast trades, gre...</p>
+          <small>Liked by your friend and 25,013 others</small>
+          <small class="tm-social-loc">Abu Dhabi, UAE</small>
+        </div>
+      </div>
+      <div class="tm-cell tm-cell--round">
+        <div class="tm-round-vid-wrap">
+          <video class="tm-video tm-video--round" preload="metadata" playsinline><source src="assets/review5.mp4" type="video/mp4"></video>
+          <button class="tm-play tm-play--round" aria-label="Play">▶</button>
+        </div>
+        <div class="tm-quote"><span class="tm-quote-mark">"</span><p>Fantastic trading platform – fast, secure, and full of useful features. Highly recommended for all traders!</p></div>
+      </div>
+    </div>
+    <div class="tm-more"><button class="tm-more-btn">More reviews</button></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft">
+  <div class="ft-nav">
+    <div class="ft-col">
+      <span class="ft-col__head">Markets &amp; Assets</span>
+      <ul class="ft-col__list">
+        <li><a href="#" class="ft-link ft-link--muted">News feed</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Assets</a></li>
+        <li><a href="#" class="ft-link ft-link--muted">Stock collections</a></li>
+        <li><a href="#" class="ft-link ft-link--muted">Industries</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <span class="ft-col__head">Analytics &amp; Tools</span>
+      <ul class="ft-col__list">
+        <li><a href="#" class="ft-link ft-link--muted">Historical quotes</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Calendars</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Trading specifications</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <span class="ft-col__head">Education &amp; Learning</span>
+      <ul class="ft-col__list">
+        <li><a href="#" class="ft-link ft-link--bold">Video tutorials</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">The basics of margin trading</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Demo trading</a></li>
+      </ul>
+    </div>
+    <div class="ft-col ft-col--cards">
+      <div class="ft-cards-row ft-cards-row--top">
+        <div class="ft-promo-card"><a href="#" class="ft-promo-card__arrow" aria-label="Open"><img src="assets/arrow-up.png" alt="" class="ft-ext-icon"></a><div class="ft-promo-card__icon"><img src="assets/affiliate-logo.svg" alt="Affiliate"></div><span class="ft-promo-card__label">Affiliate Program</span></div>
+        <div class="ft-promo-card"><a href="#" class="ft-promo-card__arrow" aria-label="Open"><img src="assets/arrow-up.png" alt="" class="ft-ext-icon"></a><div class="ft-promo-card__icon"><img src="assets/vip-logo.svg" alt="VIP"></div><span class="ft-promo-card__label">VIP</span></div>
+        <div class="ft-promo-card"><a href="#" class="ft-promo-card__arrow" aria-label="Open"><img src="assets/arrow-up.png" alt="" class="ft-ext-icon"></a><div class="ft-promo-card__icon"><img src="assets/elite-logo.svg" alt="Elite Club"></div><span class="ft-promo-card__label">Elite Club</span></div>
+      </div>
+      <div class="ft-qr-card">
+        <div class="ft-qr-card__text"><span>Scan to</span><span>download app</span></div>
+        <div class="ft-qr-card__code"><img src="assets/qr-code.png" alt="QR code"></div>
+      </div>
+    </div>
+    <div class="ft-col ft-col--row2">
+      <span class="ft-col__head">Events &amp; Community</span>
+      <ul class="ft-col__list">
+        <li><a href="#" class="ft-link ft-link--muted">Tournaments</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Our blog</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Promotions</a></li>
+      </ul>
+    </div>
+    <div class="ft-col ft-col--row2">
+      <span class="ft-col__head">About Us</span>
+      <ul class="ft-col__list">
+        <li><a href="#" class="ft-link ft-link--muted">In Numbers</a></li>
+        <li><a href="#" class="ft-link ft-link--muted">In the Press</a></li>
+        <li><a href="#" class="ft-link ft-link--muted">Awards</a></li>
+        <li><a href="#" class="ft-link ft-link--muted">Contact Us</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Sitemap</a></li>
+        <li><a href="#" class="ft-link ft-link--muted">Licenses and Safeguards</a></li>
+      </ul>
+    </div>
+    <div class="ft-col ft-col--row2">
+      <span class="ft-col__head">Support &amp; Services</span>
+      <ul class="ft-col__list">
+        <li><a href="#" class="ft-link ft-link--muted">Download app</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Help</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Deposits &amp; withdrawals</a></li>
+        <li><a href="#" class="ft-link ft-link--bold">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-social-bar">
+    <div class="ft-social-links">
+      <a href="#" class="ft-social-link"><img src="assets/instagram2.png" alt="Instagram" class="ft-social-link__icon">Instagram<img src="assets/arrow-up.png" alt="" class="ft-social-link__arrow"></a>
+      <a href="#" class="ft-social-link"><img src="assets/x-icon.png" alt="X" class="ft-social-link__icon">X (ex. Twitter)<img src="assets/arrow-up.png" alt="" class="ft-social-link__arrow"></a>
+      <a href="#" class="ft-social-link"><img src="assets/facebook2.png" alt="Facebook" class="ft-social-link__icon">Facebook<img src="assets/arrow-up.png" alt="" class="ft-social-link__arrow"></a>
+      <a href="#" class="ft-social-link"><img src="assets/youtube2.png" alt="YouTube" class="ft-social-link__icon">Youtube<img src="assets/arrow-up.png" alt="" class="ft-social-link__arrow"></a>
+    </div>
+    <div class="ft-aibot">
+      <span class="ft-aibot__text">Got questions? <a href="#" class="ft-aibot__link">AI Bot will help</a></span>
+      <a href="#" class="ft-aibot__btn" aria-label="AI Bot"><img src="assets/ai-bot.jpg" alt="AI Bot"></a>
+    </div>
+  </div>
+  <div class="ft-risk">
+    <p class="ft-risk__title">Risk Warning</p>
+    <p class="ft-risk__body">The Financial Products offered by the company include Contracts for Difference ('CFDs') and other complex financial products. Trading CFDs carries a high level of risk since leverage can work both to your advantage and disadvantage. As a result, CFDs may not be suitable for all investors because it is possible to lose all of your invested capital. You should never invest money that you cannot afford to lose. Before trading in the complex financial products offered, please ensure to understand the risks involved.</p>
+    <p class="ft-risk__body">You are granted limited non-exclusive non-transferable rights to use the IP provided on this website for personal and non-commercial purposes in relation to the services offered on the Website only.</p>
+    <p class="ft-risk__body">The services on this website are not available to residents of certain jurisdictions. The information on this website is not directed at residents of the United States of America, Canada, EU/EEA member states, the United Kingdom, Australia, and is not intended for distribution to any person in any country or jurisdiction where such distribution or use would be contrary to local law or regulation.</p>
+  </div>
+  <div class="ft-bottom">
+    <span class="ft-bottom__copy">IQ Option, © 2013–2026</span>
+    <div class="ft-bottom__powered">Powered by <a href="#" class="ft-bottom__quadcode"><img src="assets/quadcode-logo.svg" alt="Quadcode"></a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="sections.js"></script>
+
+<!-- HAMBURGER TOGGLE SCRIPT -->
+<script>
+(function(){
+  var btn = document.getElementById('hamburgerBtn');
+  var menu = document.getElementById('mobileMenu');
+  if(!btn || !menu) return;
+  btn.addEventListener('click', function(){
+    var open = menu.classList.toggle('is-open');
+    btn.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', open);
+    menu.setAttribute('aria-hidden', !open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  // Close on overlay click
+  menu.addEventListener('click', function(e){
+    if(e.target === menu){
+      menu.classList.remove('is-open');
+      btn.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', false);
+      menu.setAttribute('aria-hidden', true);
+      document.body.style.overflow = '';
+    }
+  });
+  // Close on link click
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('is-open');
+      btn.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', false);
+      menu.setAttribute('aria-hidden', true);
+      document.body.style.overflow = '';
+    });
+  });
+})();
+</script>
+</body>
+</html>
