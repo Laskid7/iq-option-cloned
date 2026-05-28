@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.5 (67469) - http://www.bohemiancoding.com/sketch -->
+    <title>Bank_transfer</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="deposit" transform="translate(-86.000000, -1363.000000)">
+            <g id="Bank_transfer" transform="translate(86.000000, 1363.000000)">
+                <rect id="Rectangle-6-Copy-13" fill="#5C6783" x="0" y="0" width="52" height="52" rx="4"></rect>
+                <path d="M41.8532082,17.5406571 L43.4615385,17.5406571 L43.4615385,21.8676538 L9,21.8676538 L9,17.5406571 L10.6083302,17.5406571 L26.2307692,10 L41.8532082,17.5406571 Z M41.2596184,37.6728536 L43.4615385,37.6728536 L43.4615385,42 L9,42 L9,37.6728536 L10.6642585,37.6728536 L10.6642585,24.3714256 L15.1960953,24.3714256 L15.1960953,37.6566857 L17.4482381,37.6566857 L17.4482381,24.3714256 L21.9800749,24.3714256 L21.9800749,37.6728536 L29.943802,37.6728536 L29.943802,24.3714256 L34.4756388,24.3714256 L34.4756388,37.6566857 L36.7277816,37.6566857 L36.7277816,24.3714256 L41.2596184,24.3714256 L41.2596184,37.6728536 Z" id="Combined-Shape" fill="#FFFFFF" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

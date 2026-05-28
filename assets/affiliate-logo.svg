@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="63" viewBox="0 0 126 63" fill="none">
+    <path d="M94.5265 62.9442H68.8711C53.5777 62.9442 40.556 52.0383 37.8963 37.0358C37.176 32.8284 39.9465 28.8425 44.1578 28.0675C48.369 27.3478 52.3586 30.1158 53.1344 34.3231C54.4642 41.9628 61.1136 47.4988 68.8711 47.4988H94.5265C103.337 47.4988 110.54 40.302 110.54 31.4998C110.54 22.6975 103.337 15.5008 94.5265 15.5008C90.2598 15.5008 86.7689 12.0131 86.7689 7.75038C86.7689 3.48767 90.2598 0 94.5265 0C111.87 0 126 14.1168 126 31.4444C126 48.7721 111.926 62.9442 94.5265 62.9442Z" fill="url(#paint0_radial_1366_7)"/>
+    <path d="M31.4735 0.0556641H57.1289C72.4223 0.0556641 85.444 10.9616 88.1037 25.9641C88.824 30.1714 86.0535 34.1574 81.8422 34.9324C77.631 35.6521 73.6414 32.8841 72.8656 28.6767C71.5358 21.0371 64.8864 15.5011 57.1289 15.5011H31.4735C22.6632 15.5011 15.4597 22.6979 15.4597 31.5001C15.4597 40.3023 22.6632 47.4991 31.4735 47.4991C35.7402 47.4991 39.2311 50.9868 39.2311 55.2495C39.2311 59.5122 35.7402 62.9998 31.4735 62.9998C14.1298 62.9445 0 48.8277 0 31.5001C0 14.1724 14.1298 0.0556641 31.4735 0.0556641Z" fill="url(#paint1_radial_1366_7)"/>
+    <defs>
+      <radialGradient id="paint0_radial_1366_7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(94.5488 8.22097) rotate(97.0085) scale(41.5112 49.4939)">
+        <stop offset="0.2006" stop-color="#BCF200" stop-opacity="0"/>
+        <stop offset="0.3737" stop-color="#BCF200" stop-opacity="0.2"/>
+        <stop offset="0.562" stop-color="#BCF200" stop-opacity="0.5"/>
+        <stop offset="0.9981" stop-color="#BCF200"/>
+      </radialGradient>
+      <radialGradient id="paint1_radial_1366_7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(31.5028 54.6953) rotate(-97.0085) scale(41.5112 49.4939)">
+        <stop offset="0.2006" stop-color="#BCF200" stop-opacity="0"/>
+        <stop offset="0.3737" stop-color="#BCF200" stop-opacity="0.2"/>
+        <stop offset="0.562" stop-color="#BCF200" stop-opacity="0.5"/>
+        <stop offset="0.9981" stop-color="#BCF200"/>
+      </radialGradient>
+    </defs>
+  </svg>
